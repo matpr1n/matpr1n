@@ -1,4 +1,3 @@
-# PrviActualRepository
 # Živjo! Sem Matija
 
 - 📍 Prihajam iz **Goriških Brd**
