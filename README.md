@@ -4,7 +4,7 @@
 - 💻 Strasten navdušenec nad **virtualizacijo, montažo videov in fotografijo**
 - 🚀 Trenutno se učim **Jave** in oblikujem z **HTML/CSS**
 - 🪄 Izven tehnologije imam zanimanje za vlake! (Stadler 610 my beloved)
-<img width="1152" height="1536" alt="Siemens Desiro Tročleni" src="https://github.com/user-attachments/assets/3e30a97d-225e-4c87-ad0a-674b0563fe6e" />
+<img width="964" height="1285" alt="Siemens Desiro Tročleni" src="https://github.com/user-attachments/assets/3e30a97d-225e-4c87-ad0a-674b0563fe6e" />
 Fotografija slikana z fotoaparatom Canon PowerShot A710 IS
 
 
