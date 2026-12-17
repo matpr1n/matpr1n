@@ -4,6 +4,8 @@
 - 💻 Strasten navdušenec nad **virtualizacijo, montažo videov in fotografijo**
 - 🚀 Trenutno se učim **Jave** in oblikujem z **HTML/CSS**
 - 🪄 Izven tehnologije imam zanimanje za vlake! (Stadler 610 my beloved)
+- [Sem Matija.pdf](https://github.com/user-attachments/files/36519290/Sem.Matija.pdf)
+
 
 
 
